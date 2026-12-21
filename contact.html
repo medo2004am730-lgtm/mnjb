@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قسيمة الشراء | دار الرافدين</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="header"><a class="brand" href="index.html"><span class="logo">ر</span><span>دار الرافدين<small>متجر الكتب | مشروع طلابي</small></span></a><nav aria-label="التنقل"><a href="index.html">الرئيسية</a><a href="about.html">المكتبة</a><a class="active" href="contact.html">التواصل والشراء <span class="cart-count" data-count>0</span></a></nav></header>
+<main class="container section">
+<section class="page-intro"><p class="eyebrow">الشراء والتواصل</p><h1>كتبك، في طريقها إليك.</h1><p>راجع الكتب والكميات، ثم أكمل قسيمة الشراء التجريبية. لا يوجد دفع أو توصيل حقيقي.</p></section>
+<div class="checkout">
+<section class="panel"><h2>بيانات الطلب</h2><form id="orderForm">
+<label for="name">الاسم الكامل</label><input id="name" required minlength="2" placeholder="اسم المستلم">
+<label for="email">البريد الإلكتروني</label><input id="email" type="email" required placeholder="name@example.com">
+<label for="phone">رقم الهاتف</label><input id="phone" type="tel" required placeholder="07xx xxx xxxx" pattern="[0-9+ ()-]{7,20}">
+<label for="subject">الموضوع</label><input id="subject" value="طلب كتب" required>
+<label for="address">العنوان</label><input id="address" required placeholder="المحافظة، المنطقة">
+<label for="message">الرسالة أو الملاحظات</label><textarea id="message" rows="3" required placeholder="ملاحظات التوصيل أو الاستفسار"></textarea>
+<button type="submit" class="btn">تأكيد الطلب التجريبي</button>
+<p id="orderResult" class="success" role="status" hidden></p>
+</form></section>
+<aside class="panel receipt"><h2>ملخص الشراء</h2><div id="cartItems"></div><div class="total"><span>المجموع</span><strong id="total">0 د.ع</strong></div><a class="link" href="about.html">إضافة كتب أخرى</a></aside>
+</div>
+<section class="notice"><h2>التواصل مع المؤسسة الحقيقية</h2><p>دار الرافدين — فرع البصرة، الجبيلة قبل شارع السايلو، العراق.</p><p>الهاتف: <a href="tel:+9647830070045" dir="ltr">+964 783 007 0045</a></p><p>البريد: <a href="mailto:info@daralrafidain.com">info@daralrafidain.com</a></p><a class="link" href="https://daralrafidain.com/contact-us">صفحة التواصل الرسمية</a></section>
+</main>
+<footer><p>دار الرافدين · مشروع تصميم صفحات الويب 2026</p><p>الطلب تجريبي، لا يتم إرسال بياناتك إلى أي جهة.</p></footer>
+</body></html>
